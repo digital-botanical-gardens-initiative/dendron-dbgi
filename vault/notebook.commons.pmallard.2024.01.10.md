@@ -42,8 +42,6 @@ Working at [[project.commons-private.arxiv]]
 - Started at time
 - Finished at time
 
-Working at [[open-notebook.commons.pmallard.2024.01.10]]
-
 
 ## Doing
 

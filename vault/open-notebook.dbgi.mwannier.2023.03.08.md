@@ -37,7 +37,7 @@ Doesn't fully work for now...
 2. Establishment of a data visualization interface for the DBGI
     => plotly dashboard (https://dash.gallery/Portal/)
 
-[[open-notebook.dbgi.mwannier.2023.02.23.md]]
+[[open-notebook.dbgi.mwannier.2023.02.23]]
 
 Use of library such as molplotly (https://github.com/wjm41/molplotly)
 
